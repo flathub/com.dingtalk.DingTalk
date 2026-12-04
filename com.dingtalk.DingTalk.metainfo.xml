@@ -37,8 +37,11 @@
     <category>Office</category>
   </categories>
   <releases>
-    <release version="9.0.0.261125002" date="2026-11-27">
+    <release version="9.0.0.261201001" date="2026-12-03">
       <description></description>
+    </release>
+    <release version="9.0.0.261125002" date="2026-11-27">
+      <description/>
     </release>
     <release version="9.0.0.261118001" date="2026-11-19">
       <description/>

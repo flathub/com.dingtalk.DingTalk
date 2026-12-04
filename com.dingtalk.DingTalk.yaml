@@ -134,9 +134,9 @@ modules:
       - type: extra-data
         filename: dingtalk.deb
         only-arches: [x86_64]
-        url: https://dtapp-pub.dingtalk.com/dingtalk-desktop/xc_dingtalk_update/linux_deb/Release/com.alibabainc.dingtalk_9.0.0.261125002_amd64.deb
-        sha256: caacb168a6330d4948ae64cca1b80f8649d33616f3ca375a80e10b9ac71c4186
-        size: 395960284
+        url: https://dtapp-pub.dingtalk.com/dingtalk-desktop/xc_dingtalk_update/linux_deb/Release/com.alibabainc.dingtalk_9.0.0.261201001_amd64.deb
+        sha256: b63b8b47d1336d83d30095e2ddd9fde5108bd9c603513a84745601ca832aaf9d
+        size: 395944872
         x-checker-data:
           type: rotating-url
           url: https://www.dingtalk.com/win/d/qd=linux_amd64
@@ -145,9 +145,9 @@ modules:
       - type: extra-data
         filename: dingtalk.deb
         only-arches: [aarch64]
-        url: https://dtapp-pub.dingtalk.com/dingtalk-desktop/xc_dingtalk_update/linux_deb/Release/com.alibabainc.dingtalk_9.0.0.261125002_arm64.deb
-        sha256: bfe5aa24c13d25f44386f163f41d63e11e26aa0df50496390524c61c9e332602
-        size: 387761800
+        url: https://dtapp-pub.dingtalk.com/dingtalk-desktop/xc_dingtalk_update/linux_deb/Release/com.alibabainc.dingtalk_9.0.0.261201001_arm64.deb
+        sha256: 8ab03e6e624b233210b0d96854e1b8914da4c4a3aff4455732ad1c938f659811
+        size: 387772112
         x-checker-data:
           type: rotating-url
           url: https://www.dingtalk.com/win/d/qd=linux_arm64
